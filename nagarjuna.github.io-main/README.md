@@ -25,4 +25,4 @@
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=plastic&logo=fastapi&logoColor=ffffff)
 ![Flask](https://img.shields.io/badge/-Flask-000000?style=plastic&logo=flask&logoColor=ffffff)
 
-![Nagarjuna reddy's Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=nagarjunareddbijjam2812y&theme=white&bg_color=ffffff&hide_border=true&line=58A6FF&color=58A6FF)
+![Nagarjuna Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=nagarjunareddybijjam2812&theme=whitek&bg_color=ffffff&hide_border=true&line=58A6FF&color=58A6FF)
