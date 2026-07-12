@@ -25,7 +25,5 @@
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=plastic&logo=fastapi&logoColor=ffffff)
 ![Flask](https://img.shields.io/badge/-Flask-000000?style=plastic&logo=flask&logoColor=ffffff)
 
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fnagarjuna reddy&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com) 
 ![nagarjuna reddy's Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=nagarjuna&theme=whitek&bg_color=ffffff&hide_border=true&line=58A6FF&color=58A6FF) 
 
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fnagarjuna reddy&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com) 
