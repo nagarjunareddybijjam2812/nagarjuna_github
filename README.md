@@ -5,6 +5,8 @@
 ![python](https://img.shields.io/badge/-Python-3776AB?style=plastic&logo=Python&logoColor=ffffff)
 ![Tensorflow](https://img.shields.io/badge/-Tensorflow-FF6F00?style=plastic&logo=Tensorflow&logoColor=ffffff)
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=plastic&logo=PyTorch&logoColor=ffffff)
+"PyTorch and Jupyter are two powerful tools that have revolutionized the way we approach machine learning and data science. With PyTorch, you can build and train neural networks with ease, thanks to its dynamic computation graph and user-friendly interface. Jupyter, on the other hand, provides an interactive environment for data exploration and visualization, making it an ideal platform for collaborative projects. Together, these tools empower you to unlock the full potential of your data and bring your ideas to life."
+
 ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=plastic&logo=Jupyter&logoColor=ffffff)
 !![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4?style=plastic&logo=googlecloud&logoColor=ffffff)
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=plastic&logo=amazonaws&logoColor=ffffff)
@@ -26,3 +28,5 @@
 ![Flask](https://img.shields.io/badge/-Flask-000000?style=plastic&logo=flask&logoColor=ffffff)
 
 ![Nagarjuna Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=nagarjunareddybijjam2812&theme=whitek&bg_color=ffffff&hide_border=true&line=58A6FF&color=58A6FF)
+!hii
+
